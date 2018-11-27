@@ -8,4 +8,4 @@ It's compile and install are handled by CMake, so that is a necessary dependency
 
 ## History
 
-[Version History] (Version History)
+[[Version History]]
